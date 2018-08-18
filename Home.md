@@ -7,6 +7,7 @@ Welcome to the sensehatProject wiki!
 
 ![Example plot](https://github.com/dnaneet/sensehatProject/blob/master/Selection_039.png)
 
+
 * **process_data.sh**  Bash script that performs the following tasks:
 
   --Calls example02.py to gather data

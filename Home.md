@@ -1,5 +1,6 @@
 Welcome to the sensehatProject wiki!
 ### Main program files and their interaction
+This set of programs that harness the Raspberry-Pi SenseHat are to measure the local temperature and relative humidity by a musical instrument.
 
 * **example02.py**  Python script that gathers and sense temperature and relative humidity data from sensehat.  It is necessary to calibrate your sensehat.
 

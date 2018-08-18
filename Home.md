@@ -5,6 +5,8 @@ Welcome to the sensehatProject wiki!
 
 * **comfort.sh**  Gnuplot script that plots the relative humidity (%) and temperature (deg C) data in a 2x1 subplot.  The resulting plot is a pdf that has the date in it's file name.
 
+![Example plot](https://github.com/dnaneet/sensehatProject/blob/master/Selection_039.png)
+
 * **process_data.sh**  Bash script that performs the following tasks:
 
   --Calls example02.py to gather data
